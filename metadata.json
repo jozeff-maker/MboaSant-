@@ -1,0 +1,6 @@
+{
+  "name": "Mboa Santé",
+  "description": "L'expert santé du kwatt pour les Camerounais. Conseils rapides, pharmacies de garde et orientation médicale en Camfranglais.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
